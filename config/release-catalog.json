@@ -4,6 +4,7 @@
   "kind": "examples",
   "catalogs": [
     "products.json",
-    "products/mo62a/examples.json"
+    "products/mo62a/examples.json",
+    "products/mo68a/examples.json"
   ]
 }

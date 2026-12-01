@@ -1,0 +1,27 @@
+Video input and derived demonstration media
+Creator: domdomegg, https://commons.wikimedia.org/wiki/User:Domdomegg
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+Full terms and disclaimer: https://creativecommons.org/licenses/by/4.0/legalcode.en
+
+Input: Amazon warehouse BHX4 loading docks 1.webm, revision 929950166
+https://commons.wikimedia.org/wiki/File:Amazon_warehouse_BHX4_loading_docks_1.webm
+Changes: entire clip; fixed 1280x720 crop at (0,300); 30 fps H.264; audio removed.
+inputs/evaluation.mp4 SHA-256: fba367bfad48335444a236123afde022c28dd7ed4dce9d9b1422179d295d49c5
+
+Result videos and stills additionally show model detections, an illustrative
+image-space zone, timing and the source credit. Nothing in the frame is
+generated; the application only draws over the decoded frames. The animated
+preview uses source time 6.8-10.3 seconds at 8 fps and 640x360 pixels. The full
+result MP4 preserves the source timeline, so its playback speed is not the rate
+at which the board processed the clip.
+
+This is a third-party clip replayed through an example application, not an
+InHand customer deployment and not a live camera. The zone does not describe a
+real restricted area. No misconduct, identity or worker performance is inferred.
+Amazon, the videographer and the depicted people do not endorse this example.
+Copyright permission is not a blanket privacy, publicity or trademark clearance
+for other uses.
+
+Example code and documentation: repository CC BY-SA 4.0 (see LICENSE).
+TI model and tool downloads: separate upstream licenses; not relicensed here.
