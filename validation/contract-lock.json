@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "contract_version": 2,
+  "contract_version": 3,
   "kind": "catalogs",
   "repository": "developer",
-  "commit": "eab12fa9bbc0580827c5b960ac3ebd679e7afab0",
+  "commit": "1d0848ef363733317c63d82da4712ae30f73798b",
   "files": {
-    "catalogs.mjs": "83e368ec6c57bd64876afb0bfe3ae6da7f645dbd6da02c9a6bc698bae5116b23"
+    "catalogs.mjs": "adf5004239ad9c62cd65c0f3ba4f3838d6e323d0c2b9ac4e22415e7dc395d003"
   }
 }
