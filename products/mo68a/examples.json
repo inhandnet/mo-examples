@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "status_values": {
+    "source-available": "Source and requirements are available; catalog publication adds no hardware verification."
+  },
+  "examples": [
+    {
+      "id": "zone-demo",
+      "title": "Zone occupancy demo",
+      "category": "ai",
+      "path": "ai/zone-demo",
+      "readme": "ai/zone-demo/README.md",
+      "entrypoints": [
+        "ai/zone-demo/run_video.py"
+      ],
+      "boards": [
+        "mo-68a"
+      ],
+      "images": [
+        "V1.1.0"
+      ],
+      "models": [
+        "ONR-OD-8220-yolox-s-lite-mmdet-coco-640x640"
+      ],
+      "verification": "source-available",
+      "documentation": "/docs/mo-68a/application-development/ai/tutorial-yolo/",
+      "notes": "Application sources, the zone configuration and the licensed input clip. The detector ships in the image under /opt/model_zoo, so this example compiles nothing and publishes no model binary; the bundle's provenance is recorded in mo-models."
+    }
+  ]
+}
